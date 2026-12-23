@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zyarth – Restore. Upscale. Relive. | Video restoration, Madurai</title>
+<meta name="description" content="Zyarth restores old TV serials, cartoons and family videos: clean-up of flicker, specks and tape damage, then Full HD and 4K upscaling with sound in sync. Free 30-second sample.">
+<meta property="og:title" content="Zyarth – Restore. Upscale. Relive.">
+<meta property="og:description" content="Video restoration and 4K upscaling for serials, cartoons and family films.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%232F5BFF'/%3E%3Cpath d='M9 9 H19 L9 19 H19' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#2F5BFF}a:hover{color:#1A3FD6}
+.zy-btn{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}.zy-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,91,255,.25)}
+.zy-word{display:inline-block;animation:zyWord 1s cubic-bezier(.2,.8,.2,1) both}@keyframes zyWord{from{opacity:0;transform:translateY(40px) rotate(4deg);filter:blur(8px)}}
+.zy-fade{animation:zyFade 1.1s ease both}@keyframes zyFade{from{opacity:0;transform:translateY(20px)}}
+.zy-in{animation:zyFade .9s cubic-bezier(.2,.7,.2,1) both}
+.zy-float{animation:zyFloat 5s ease-in-out infinite}@keyframes zyFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.zy-flick{animation:zyFlick 1.2s steps(2) infinite}@keyframes zyFlick{0%{opacity:.9}50%{opacity:1}}
+.zy-speck{animation:zySpeck 1.9s steps(1) infinite}@keyframes zySpeck{0%{opacity:1}35%{opacity:0}75%{opacity:1}}
+.zy-marq{animation:zyMarq 36s linear infinite}@keyframes zyMarq{to{transform:translateX(-50%)}}
+.zy-tile{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}.zy-tile:hover{transform:translateY(-6px);box-shadow:0 30px 60px rgba(10,10,15,.08)}
+.zy-px{animation:zyPx 4s ease-in-out infinite}@keyframes zyPx{0%,15%{background-size:28px 28px}50%,85%{background-size:4px 4px}100%{background-size:28px 28px}}
+.zy-bar{animation:zyBar 1.1s ease-in-out infinite alternate;transform-origin:bottom}@keyframes zyBar{from{transform:scaleY(.3)}}
+.zy-ring{stroke-dasharray:226;animation:zyRing 30s linear infinite}@keyframes zyRing{from{stroke-dashoffset:0}to{stroke-dashoffset:226}}
+.zy-dot{animation:zyDot 1.6s ease-in-out infinite}@keyframes zyDot{0%{box-shadow:0 0 0 0 rgba(47,91,255,.5)}100%{box-shadow:0 0 0 10px rgba(47,91,255,0)}}
+.zy-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3}
+@media (max-width:760px){h1{font-size:54px !important;letter-spacing:-2px !important}h2{font-size:38px !important}.zy-hide-sm{display:none !important}.zy-wide{grid-column:auto !important}}
+@media (prefers-reduced-motion:reduce){.zy-word,.zy-fade,.zy-in,.zy-float,.zy-flick,.zy-speck,.zy-marq,.zy-px,.zy-bar,.zy-ring,.zy-dot{animation:none}}
+</style>
+
+</head>
+<body>
+
+<div style="font-family: Geist, Inter, system-ui, sans-serif; color: #0A0A0F; background: #FFFFFF; overflow-x: hidden">
+
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+<defs>
+<filter id="zyPixel" x="0" y="0" width="100%" height="100%"><feFlood x="5" y="5" width="3" height="3"></feFlood><feComposite width="12" height="12"></feComposite><feTile result="zyT"></feTile><feComposite in="SourceGraphic" in2="zyT" operator="in"></feComposite><feMorphology operator="dilate" radius="6"></feMorphology></filter>
+<linearGradient id="zySky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#132A6B"></stop><stop offset=".6" stop-color="#E0664A"></stop><stop offset="1" stop-color="#FFC46B"></stop></linearGradient>
+<linearGradient id="zyWater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8904F"></stop><stop offset="1" stop-color="#0E1A45"></stop></linearGradient>
+</defs>
+<symbol id="zyScene" viewBox="0 0 960 540">
+<rect width="960" height="360" fill="url(#zySky)"></rect>
+<circle cx="170" cy="60" r="2" fill="#FFF"></circle><circle cx="330" cy="36" r="1.5" fill="#FFF"></circle><circle cx="760" cy="70" r="1.8" fill="#FFF"></circle><circle cx="880" cy="30" r="1.3" fill="#FFF"></circle>
+<circle cx="640" cy="294" r="78" fill="#FFE6AE"></circle>
+<path d="M0 320 L130 240 L250 300 L390 210 L540 312 L700 242 L840 292 L960 250 L960 360 L0 360Z" fill="#7A3650"></path>
+<path d="M210 360 V294 H225 V267 H237 V240 H249 V213 H264 L279 192 L294 213 H309 V240 H321 V267 H333 V294 H348 V360Z" fill="#331530"></path>
+<rect y="357" width="960" height="183" fill="url(#zyWater)"></rect>
+<rect x="576" y="375" width="138" height="6" rx="3" fill="#FFE6AE" opacity=".85"></rect><rect x="597" y="399" width="96" height="4" rx="2" fill="#FFE6AE" opacity=".6"></rect><rect x="615" y="420" width="60" height="4" rx="2" fill="#FFE6AE" opacity=".4"></rect>
+<path d="M375 447 L495 447 L477 471 L393 471Z" fill="#14091F"></path><path d="M435 447 V393 L468 438Z" fill="#F6E6C8"></path>
+<path d="M834 540 C822 450 828 393 849 324" stroke="#0F0717" stroke-width="13" fill="none"></path>
+<path d="M849 324 C795 303 765 318 744 342 M849 324 C900 297 933 309 954 333 M849 324 C822 279 792 273 768 279 M849 324 C885 273 918 270 942 279 M849 324 C849 285 864 264 885 255" stroke="#0F0717" stroke-width="12" fill="none" stroke-linecap="round"></path>
+<path d="M60 540 C69 456 63 405 45 351" stroke="#0F0717" stroke-width="10" fill="none"></path>
+<path d="M45 351 C6 333 -15 345 -24 363 M45 351 C84 327 111 333 129 351 M45 351 C21 315 0 309 -15 315 M45 351 C69 309 93 303 114 309" stroke="#0F0717" stroke-width="10" fill="none" stroke-linecap="round"></path>
+</symbol>
+</svg>
+
+<header style="padding: 20px 24px 0">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; gap: 16px; align-items: center; justify-content: space-between; border: 1px solid #ECEDF1; background: #FFFFFF; border-radius: 999px; padding: 10px 10px 10px 22px; box-shadow: 0 8px 30px rgba(10,10,15,.05)">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0A0A0F">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#2F5BFF"></rect><path d="M9 9 H19 L9 19 H19" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-weight: 700; font-size: 20px; letter-spacing: -.5px">Zyarth</span>
+</a>
+<nav class="zy-hide-sm" style="display: flex; gap: 30px; font-size: 15px; font-weight: 500">
+<a href="#features" style="color: #4A4B57; text-decoration: none">Features</a>
+<a href="#how" style="color: #4A4B57; text-decoration: none">How it works</a>
+<a href="#contact" style="color: #4A4B57; text-decoration: none">Contact</a>
+</nav>
+<a class="zy-btn" href="#contact" style="background: #0A0A0F; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 12px 22px; border-radius: 999px">Free sample</a>
+</div>
+</header>
+
+<section id="top" style="padding: 80px 24px 40px; text-align: center">
+<p class="zy-fade" style="margin: 0 auto; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 500; color: #2F5BFF; background: #EEF2FF; border-radius: 999px; padding: 8px 16px">
+<span class="zy-dot" style="width: 8px; height: 8px; border-radius: 50%; background: #2F5BFF; display: inline-block"></span>AI video restoration studio · Madurai</p>
+<h1 style="margin: 28px auto 0; font-weight: 800; font-size: 108px; line-height: .95; letter-spacing: -5px; max-width: 1100px">
+<span class="zy-word">Restore.</span> <span class="zy-word" style="animation-delay: .12s; color: #2F5BFF">Upscale.</span> <span class="zy-word" style="animation-delay: .24s">Relive.</span>
+</h1>
+<p class="zy-fade" style="margin: 28px auto 0; font-size: 20px; line-height: 1.6; color: #5B5C68; max-width: 620px; animation-delay: .4s">Old serials, cartoons and family videos, cleaned of tape damage and rebuilt in Full HD and 4K, with natural faces and sound in perfect sync.</p>
+<div class="zy-fade" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; animation-delay: .5s">
+<a class="zy-btn" href="#contact" style="background: #2F5BFF; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 17px 30px; border-radius: 999px">Restore 30 seconds free</a>
+<a class="zy-btn" href="#how" style="background: #F3F4F7; color: #0A0A0F; text-decoration: none; font-weight: 600; font-size: 16px; padding: 17px 30px; border-radius: 999px">See how it works</a>
+</div>
+</section>
+
+<section style="padding: 32px 24px 100px">
+<div class="zy-fade" style="position: relative; max-width: 1180px; margin: 0 auto; animation-delay: .6s">
+<div style="position: relative; border-radius: 32px; overflow: hidden; aspect-ratio: 16 / 9; background: #0A0A0F; box-shadow: 0 60px 120px rgba(20,30,80,.25)">
+<div class="zy-flick" style="position: absolute; inset: 0; filter: url(#zyPixel) saturate(.35) sepia(.4) contrast(.85)">
+<svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" style="width: 100%; height: 100%; display: block" aria-hidden="true"><use href="#zyScene"></use></svg>
+</div>
+<span class="zy-speck" style="position: absolute; left: 11%; top: 34%; width: 6px; height: 6px; border-radius: 50%; background: #FFF"></span>
+<span class="zy-speck" style="position: absolute; left: 28%; top: 66%; width: 3px; height: 14px; background: #EDE6D2; animation-delay: .6s"></span>
+<span class="zy-speck" style="position: absolute; left: 20%; top: 18%; width: 5px; height: 5px; border-radius: 50%; background: #FFF; animation-delay: 1.2s"></span>
+<span style="position: absolute; left: 20px; top: 20px; font-size: 13px; font-weight: 600; color: #FFFFFF; background: rgba(10,10,15,.6); border-radius: 999px; padding: 7px 14px">Before · 360p tape</span>
+<div id="zy-after" style="position: absolute; inset: 0; clip-path: inset(0 0 0 58%)">
+<svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" style="width: 100%; height: 100%; display: block" aria-hidden="true"><use href="#zyScene"></use></svg>
+<span style="position: absolute; right: 20px; top: 20px; font-size: 13px; font-weight: 600; color: #FFFFFF; background: #2F5BFF; border-radius: 999px; padding: 7px 14px">After · 4K Ultra HD</span>
+</div>
+<div id="zy-div" style="position: absolute; top: 0; bottom: 0; left: 58%; width: 3px; margin-left: -1.5px; background: #FFFFFF; pointer-events: none; z-index: 2">
+<div style="position: absolute; top: 50%; left: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px rgba(0,0,0,.3)">
+<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6 L3 12 L9 18 M15 6 L21 12 L15 18" stroke="#2F5BFF" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+</div>
+<input class="zy-range" type="range" min="0" max="100" value="58" id="zy-range" aria-label="Drag to compare the old video with the restored video">
+</div>
+<div class="zy-float zy-hide-sm" style="position: absolute; left: -28px; bottom: 70px; background: #FFFFFF; border-radius: 18px; padding: 14px 18px; box-shadow: 0 20px 50px rgba(10,10,15,.15); display: flex; align-items: center; gap: 12px; z-index: 4">
+<span style="width: 36px; height: 36px; border-radius: 10px; background: #EEF2FF; color: #2F5BFF; font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center">4K</span>
+<span style="text-align: left"><b style="display: block; font-size: 15px">Ultra HD output</b><span style="font-size: 13px; color: #5B5C68">36× more pixels</span></span>
+</div>
+<div class="zy-float zy-hide-sm" style="position: absolute; right: -28px; top: 90px; background: #FFFFFF; border-radius: 18px; padding: 14px 18px; box-shadow: 0 20px 50px rgba(10,10,15,.15); display: flex; align-items: center; gap: 12px; z-index: 4; animation-delay: 1.5s">
+<span style="width: 36px; height: 36px; border-radius: 10px; background: #E8F8EF; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9.5 L7.5 13 L14 5" stroke="#16A34A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+<span style="text-align: left"><b style="display: block; font-size: 15px">Lip sync checked</b><span style="font-size: 13px; color: #5B5C68">on every file</span></span>
+</div>
+<p style="margin: 22px 0 0; text-align: center; font-size: 14px; color: #5B5C68">Drag the line to compare</p>
+</div>
+</section>
+
+<div style="padding: 0 0 100px; overflow: hidden">
+<p style="margin: 0 0 24px; text-align: center; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: #8A8B96">MADE FOR</p>
+<div class="zy-marq" style="display: flex; gap: 14px; width: max-content">
+<span style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">TV serials</span><span style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Cartoons</span><span style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Wedding films</span><span style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Family videos</span><span style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">YouTube channels</span><span style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Film archives</span><span style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Old movies</span>
+<span aria-hidden="true" style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">TV serials</span><span aria-hidden="true" style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Cartoons</span><span aria-hidden="true" style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Wedding films</span><span aria-hidden="true" style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Family videos</span><span aria-hidden="true" style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">YouTube channels</span><span aria-hidden="true" style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Film archives</span><span aria-hidden="true" style="font-size: 18px; font-weight: 600; background: #F3F4F7; border-radius: 999px; padding: 14px 26px">Old movies</span>
+</div>
+</div>
+
+<section id="features" style="padding: 0 24px 120px">
+<div style="max-width: 1180px; margin: 0 auto">
+<h2 data-reveal style="margin: 0 auto; text-align: center; font-weight: 800; font-size: 64px; line-height: 1; letter-spacing: -3px; max-width: 760px">Everything your old video needs.</h2>
+<p data-reveal style="margin: 20px auto 0; text-align: center; font-size: 18px; color: #5B5C68; max-width: 560px">One careful process, from tired tape to a clean, sharp file ready for TV and YouTube.</p>
+<div style="margin-top: 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<div class="zy-tile zy-wide" data-reveal style="grid-column: span 2; min-width: 0; background: #0A0A0F; color: #FFFFFF; border-radius: 28px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; overflow: hidden">
+<div style="flex: 1 1 260px; min-width: 0">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #8FA8FF">UPSCALING</p>
+<p style="margin: 14px 0 0; font-weight: 800; font-size: 96px; line-height: 1; letter-spacing: -4px">36×</p>
+<p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #B5B6C2">more pixels from 360p to 4K. New detail in faces, costumes, jewellery and backgrounds.</p>
+</div>
+<div class="zy-px" style="flex: 0 0 220px; height: 220px; border-radius: 20px; background-color: #1B2A6B; background-image: linear-gradient(45deg, #2F5BFF 25%, transparent 25%, transparent 75%, #2F5BFF 75%), linear-gradient(45deg, #2F5BFF 25%, #E0664A 25%, #E0664A 75%, #2F5BFF 75%); background-size: 28px 28px; background-position: 0 0, 14px 14px" aria-hidden="true"></div>
+</div>
+<div class="zy-tile" data-reveal style="background: #F3F4F7; border-radius: 28px; padding: 36px; animation-delay: .08s">
+<div style="position: relative; height: 120px; border-radius: 16px; background: #1A1A22; overflow: hidden">
+<span class="zy-speck" style="position: absolute; left: 20%; top: 30%; width: 6px; height: 6px; border-radius: 50%; background: #FFF"></span>
+<span class="zy-speck" style="position: absolute; left: 62%; top: 55%; width: 3px; height: 12px; background: #EDE6D2; animation-delay: .5s"></span>
+<span class="zy-speck" style="position: absolute; left: 80%; top: 25%; width: 5px; height: 5px; border-radius: 50%; background: #FFF; animation-delay: 1s"></span>
+</div>
+<h3 style="margin: 24px 0 8px; font-size: 22px; font-weight: 700; letter-spacing: -.5px">Clean-up</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B5C68">Flicker, specks, scratches and tape tears removed, without smearing faces.</p>
+</div>
+<div class="zy-tile" data-reveal style="background: #F3F4F7; border-radius: 28px; padding: 36px; animation-delay: .12s">
+<div style="height: 120px; border-radius: 16px; background: #EEF2FF; display: flex; align-items: center; justify-content: center; gap: 6px">
+<span class="zy-bar" style="width: 6px; height: 50px; border-radius: 3px; background: #2F5BFF"></span><span class="zy-bar" style="width: 6px; height: 80px; border-radius: 3px; background: #2F5BFF; animation-delay: .2s"></span><span class="zy-bar" style="width: 6px; height: 40px; border-radius: 3px; background: #2F5BFF; animation-delay: .4s"></span><span class="zy-bar" style="width: 6px; height: 90px; border-radius: 3px; background: #2F5BFF; animation-delay: .1s"></span><span class="zy-bar" style="width: 6px; height: 60px; border-radius: 3px; background: #2F5BFF; animation-delay: .3s"></span><span class="zy-bar" style="width: 6px; height: 44px; border-radius: 3px; background: #2F5BFF; animation-delay: .5s"></span><span class="zy-bar" style="width: 6px; height: 74px; border-radius: 3px; background: #2F5BFF; animation-delay: .15s"></span>
+</div>
+<h3 style="margin: 24px 0 8px; font-size: 22px; font-weight: 700; letter-spacing: -.5px">Sound in sync</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B5C68">Picture, colour and lip sync checked on every file before delivery.</p>
+</div>
+<div class="zy-tile" data-reveal style="background: #F3F4F7; border-radius: 28px; padding: 36px; animation-delay: .16s">
+<div style="height: 120px; border-radius: 16px; background: #FFFFFF; display: flex; align-items: center; justify-content: center">
+<svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="36" stroke="#E6E8F0" stroke-width="6" fill="none"></circle><circle class="zy-ring" cx="42" cy="42" r="36" stroke="#2F5BFF" stroke-width="6" fill="none" stroke-linecap="round" transform="rotate(-90 42 42)"></circle><text x="42" y="49" text-anchor="middle" font-size="20" font-weight="800" fill="#0A0A0F" font-family="Geist, sans-serif">30s</text></svg>
+</div>
+<h3 style="margin: 24px 0 8px; font-size: 22px; font-weight: 700; letter-spacing: -.5px">Free sample</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B5C68">We restore 30 seconds of your own video free, so you see it before you decide.</p>
+</div>
+<div class="zy-tile" data-reveal style="background: #F3F4F7; border-radius: 28px; padding: 36px; animation-delay: .2s">
+<div style="height: 120px; border-radius: 16px; background: #FFFFFF; display: flex; align-items: center; justify-content: center">
+<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="28" width="36" height="28" rx="7" fill="#2F5BFF"></rect><path d="M22 28 V20 A10 10 0 0 1 42 20 V28" stroke="#0A0A0F" stroke-width="5" fill="none"></path><circle cx="32" cy="42" r="4" fill="#FFFFFF"></circle></svg>
+</div>
+<h3 style="margin: 24px 0 8px; font-size: 22px; font-weight: 700; letter-spacing: -.5px">Private by default</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B5C68">Your files are never shared or shown, and are deleted after delivery. NDA on request.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding: 120px 24px; background: #F7F8FA">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px">
+<div data-reveal style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0; font-weight: 800; font-size: 64px; line-height: 1; letter-spacing: -3px">Four steps. Zero hassle.</h2>
+<p style="margin: 20px 0 0; font-size: 18px; line-height: 1.6; color: #5B5C68; max-width: 420px">You send one clip. We handle everything else and keep you updated on WhatsApp.</p>
+<a class="zy-btn" href="#contact" style="display: inline-block; margin-top: 32px; background: #0A0A0F; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 28px; border-radius: 999px">Start now</a>
+</div>
+<ol style="flex: 1 1 480px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
+<li data-reveal style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border-radius: 22px; padding: 26px"><span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #2F5BFF; color: #FFFFFF; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span><span><b style="display: block; font-size: 20px; letter-spacing: -.3px">Send a clip</b><span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.6; color: #5B5C68">Share any video by drive link. NDA first if you need one.</span></span></li>
+<li data-reveal style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border-radius: 22px; padding: 26px; animation-delay: .08s"><span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #EEF2FF; color: #2F5BFF; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span><span><b style="display: block; font-size: 20px; letter-spacing: -.3px">Get your free sample</b><span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.6; color: #5B5C68">30 seconds restored free, so you can judge the result.</span></span></li>
+<li data-reveal style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border-radius: 22px; padding: 26px; animation-delay: .16s"><span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #EEF2FF; color: #2F5BFF; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span><span><b style="display: block; font-size: 20px; letter-spacing: -.3px">We restore</b><span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.6; color: #5B5C68">Clean-up, upscaling and a full check, with a clear delivery date.</span></span></li>
+<li data-reveal style="display: flex; gap: 20px; align-items: flex-start; background: #FFFFFF; border-radius: 22px; padding: 26px; animation-delay: .24s"><span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #EEF2FF; color: #2F5BFF; font-weight: 800; display: flex; align-items: center; justify-content: center">4</span><span><b style="display: block; font-size: 20px; letter-spacing: -.3px">Enjoy it in 4K</b><span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.6; color: #5B5C68">Files ready to upload, with one round of fixes included.</span></span></li>
+</ol>
+</div>
+</section>
+
+<section id="contact" style="padding: 100px 24px">
+<div data-reveal style="max-width: 1180px; margin: 0 auto; background: #2F5BFF; color: #FFFFFF; border-radius: 36px; padding: 88px 40px; text-align: center; position: relative; overflow: hidden">
+<h2 style="margin: 0 auto; font-weight: 800; font-size: 80px; line-height: .95; letter-spacing: -4px; max-width: 860px">Bring your memories back.</h2>
+<p style="margin: 24px auto 0; font-size: 19px; line-height: 1.6; color: #DCE4FF; max-width: 520px">Send one clip and we'll restore 30 seconds of it free. No commitment.</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a class="zy-btn" href="https://wa.me/918778667396" style="background: #FFFFFF; color: #0A0A0F; text-decoration: none; font-weight: 600; font-size: 16px; padding: 17px 28px; border-radius: 999px">WhatsApp +91 87786 67396</a>
+<a class="zy-btn" href="tel:+918778667396" style="border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px">Call Vijay Arther</a>
+<a class="zy-btn" href="mailto:hello@zyarth.in" style="border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 26px; border-radius: 999px">hello@zyarth.in</a>
+</div>
+</div>
+</section>
+
+<footer style="padding: 0 24px 40px">
+<div style="max-width: 1180px; margin: 0 auto; border-top: 1px solid #ECEDF1; padding-top: 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; font-size: 14px; color: #5B5C68">
+<span style="display: flex; align-items: center; gap: 8px; font-weight: 700; color: #0A0A0F"><svg width="22" height="22" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#2F5BFF"></rect><path d="M9 9 H19 L9 19 H19" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Zyarth</span>
+<span>© 2026 Zyarth, Madurai · Founder Vijay Arther · Udyam No. UDYAM-TN-12-0181868 · zyarth.in</span>
+</div>
+</footer>
+</div>
+<script>
+(function(){
+var after=document.getElementById('zy-after'),div=document.getElementById('zy-div'),rng=document.getElementById('zy-range');
+function set(p){after.style.clipPath='inset(0 0 0 '+p+'%)';div.style.left=p+'%';rng.value=p;}
+var touched=false;rng.addEventListener('input',function(){touched=true;set(rng.value);});
+var reduce=false;try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+if(reduce)return;
+try{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('zy-in');io.unobserve(en.target);}})},{rootMargin:'0px 0px 8% 0px'});
+document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el)});}catch(e){}
+var keys=[[0,58],[1100,92],[2400,30],[3400,58]],start=performance.now()+1300;
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function step(now){if(touched)return;var t=now-start;if(t<0){requestAnimationFrame(step);return}
+var p=58;for(var i=1;i<keys.length;i++){if(t<=keys[i][0]){var a=keys[i-1],b=keys[i];p=a[1]+(b[1]-a[1])*ease((t-a[0])/(b[0]-a[0]));break}}
+set(Math.round(p*10)/10);if(t<keys[keys.length-1][0])requestAnimationFrame(step)}
+requestAnimationFrame(step);
+})();
+</script>
+</body>
+</html>
